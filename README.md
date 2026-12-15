@@ -6,16 +6,15 @@
 
 **Exploring Data • Securing Networks • Building Practical Systems**
 
-<img src="https://demolab.com" alt="Typing SVG" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Information+Technology+Student+%40+UNEJ;Data+Science+%26+Network+Engineering;Relational+Database+%26+AI+Systems;Associate+Network+Administrator+%28KOMDIGI%29)](https://git.io/typing-svg)
 
 <br/>
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Instagram](https://shields.io)](https://instagram.com)
-[![TikTok](https://shields.io)](https://tiktok.com)
-[![YouTube](https://shields.io)](https://youtube.com)
-[![Email](https://shields.io)](mailto:tegarhafidzfirdausy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tegarhafidzfirdausy)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@tegarrhfz)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@tegarhfz)
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Tegarhfz) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tegarhafidzfirdausy@gmail.com)
 
 </div>
 
@@ -38,15 +37,15 @@ I'm passionate about **Data Science, Network Engineering, Relational Database Mo
 
 ## 💻 Tech Stack & Tools
 
-![Python](https://shields.io)
-![Postgres](https://shields.io)
-![PHP](https://shields.io)
-![Java](https://shields.io)
-![Next JS](https://shields.io)
-![Cloudflare](https://shields.io)
-![Google Cloud](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
+![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -93,8 +92,8 @@ Information Technology
 ## 💻 Featured Projects
 
 - **[SIBIMA-AI](https://github.com/Rafli-Jayy/SIBIMA-AI)** — AI-powered tutoring management information system built with Python CLI, PostgreSQL (18 relational entities), and a role-based Google Gemini assistant with RAG.
-- **[SIRASA](https://github.com)** — Hospital outpatient queue management system featuring real-time PostgreSQL `LISTEN/NOTIFY` synchronization and offline Piper Text-to-Speech (TTS) announcements.
-- **[Personal Portfolio](https://vercel.app)** — Interactive minimalist developer portfolio built with Astro and Tailwind CSS, deployed on Vercel.
+- **[SIRASA](https://github.com/Rafli-Jayy/SIRASA)** — Hospital outpatient queue management system featuring real-time PostgreSQL `LISTEN/NOTIFY` synchronization and offline Piper Text-to-Speech (TTS) announcements.
+- **[Personal Portfolio](https://tegarhfz.vercel.app/	)** — Interactive minimalist developer portfolio built with Astro and Tailwind CSS, deployed on Vercel.
 - **Vehicle Speed Detection System** — Computer vision and data analysis pipeline designed to detect, track, and measure vehicle speeds for traffic monitoring.
 
 ---
@@ -113,7 +112,7 @@ Information Technology
 ![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Tegarhfz&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ### ✍️ Random Dev Quote
-![Random Dev Quote](https://vercel.app)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
