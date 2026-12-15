@@ -10,15 +10,12 @@
 
 <br/>
 
-<a href="https://vercel.app" target="_blank">
-  <img src="https://shields.io" alt="Portfolio" />
-</a>
-<a href="https://linkedin.com" target="_blank">
-  <img src="https://shields.io" alt="LinkedIn" />
-</a>
-<a href="mailto:tegarhafidzfirdausy@gmail.com">
-  <img src="https://shields.io" alt="Email" />
-</a>
+[![Portfolio](https://shields.io)](https://vercel.app)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![TikTok](https://shields.io)](https://tiktok.com)
+[![YouTube](https://shields.io)](https://youtube.com)
+[![Email](https://shields.io)](mailto:tegarhafidzfirdausy@gmail.com)
 
 </div>
 
@@ -39,29 +36,17 @@ I'm passionate about **Data Science, Network Engineering, Relational Database Mo
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 💻 Tech Stack & Tools
 
-### 💻 Languages & Core
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="TypeScript" />
-</p>
-
-### 🗄️ Databases & Modeling
-<p>
-  <img src="https://shields.io" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="Oracle" />
-</p>
-
-### 🤖 AI, Networking & Workflow
-<p>
-  <img src="https://shields.io" alt="Google Gemini" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="Astro" />
-</p>
+![Python](https://shields.io)
+![Postgres](https://shields.io)
+![PHP](https://shields.io)
+![Java](https://shields.io)
+![Next JS](https://shields.io)
+![Cloudflare](https://shields.io)
+![Google Cloud](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 ---
 
@@ -117,14 +102,19 @@ Information Technology
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://vercel.app" alt="Tegarhfz GitHub Stats" />
-  <img height="170" src="https://vercel.app" alt="Top Languages" />
-</div>
 
-<br/>
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Tegarhfz&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-<div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+![GitHub Streak](https://streak-stats.demolab.com/?user=Tegarhfz&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Tegarhfz&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+### 🔝 Top Contributed Repo
+![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Tegarhfz&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+
+### ✍️ Random Dev Quote
+![Random Dev Quote](https://vercel.app)
+
 </div>
 
 ---
@@ -139,6 +129,6 @@ I'm always open to learning opportunities, exchanging ideas, and collaborating o
 
 <br/>
 
-<img src="https://komarev.com" alt="Profile Views" />
+[![Profile Views](https://komarev.com/ghpvc/?username=Tegarhfz&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
