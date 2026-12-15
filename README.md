@@ -1,24 +1,144 @@
-# 💫 About Me:
-Hi 👋, I'm Tegar Hafidz Firdausy — an Undergraduate Information Technology Student at the Faculty of Computer Science, Universitas Jember (UNEJ). I am passionate about Data Science, Network Engineering, relational database modeling, and AI-driven backend systems.<br><br>🔭 Currently working on: SIBIMA-AI (AI-Powered Tutoring System with Google Gemini & RAG) & SIRASA (Real-Time Queue System)<br>🌱 Currently learning: Data Science, Advanced PostgreSQL Architecture, and Network Security Administration<br>🛡️ Certifications: Associate Network Administrator (Fundamental & Intermediate) — KOMDIGI Digital Talent Scholarship (DTS) 2026<br>💬 Ask me about: Python, PostgreSQL, Relational Database Modeling (ERD), Network Troubleshooting, and Git<br>🌐 Portfolio: https://tegarhfz.vercel.app<br>📫 Reach me at: tegarhafidzfirdausy@gmail.com<br>
+<div align="center">
 
+# Hi there, I'm Tegar Hafidz Firdausy! 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@tegarrhfz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tegarhafidzfirdausy) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@tegarhfz) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@Tegarhfz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tegarhafidzfirdausy@gmail.com) 
+### 🎓 Information Technology Student | 💻 Data Science & Network Engineering
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Tegarhfz&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Tegarhfz&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tegarhfz&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+**Exploring Data • Securing Networks • Building Practical Systems**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="https://demolab.com" alt="Typing SVG" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Tegarhfz&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+<br/>
+
+<a href="https://vercel.app" target="_blank">
+  <img src="https://shields.io" alt="Portfolio" />
+</a>
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://shields.io" alt="LinkedIn" />
+</a>
+<a href="mailto:tegarhafidzfirdausy@gmail.com">
+  <img src="https://shields.io" alt="Email" />
+</a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Tegarhfz&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm **Tegar Hafidz Firdausy**, an undergraduate Information Technology student at the **Faculty of Computer Science, Universitas Jember (UNEJ)**, Indonesia.
+
+I'm passionate about **Data Science, Network Engineering, Relational Database Modeling**, and building practical **AI-driven backend systems**.
+
+- 🎓 Studying **Information Technology** at Universitas Jember
+- 🛡️ Certified **Associate Network Administrator (Fundamental & Intermediate)** via **KOMDIGI Digital Talent Scholarship (DTS) 2026**
+- 💻 Building solutions with **Python, PostgreSQL, and Oracle SQL Data Modeler**
+- 🤖 Developing AI-integrated systems using **Google Gemini API & RAG**
+- 📊 Experienced in **Data Analysis** and computer vision pipelines
+- 🌐 Check out my interactive portfolio at **[tegarhfz.vercel.app](https://vercel.app)**
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Languages & Core
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="TypeScript" />
+</p>
+
+### 🗄️ Databases & Modeling
+<p>
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="Oracle" />
+</p>
+
+### 🤖 AI, Networking & Workflow
+<p>
+  <img src="https://shields.io" alt="Google Gemini" />
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="Astro" />
+</p>
+
+---
+
+## 🚀 Areas of Interest
+
+<div align="center">
+
+| 📊 Data Science & Analytics | 🌐 Network Engineering |
+| :---: | :---: |
+| Extracting insights and building computer vision pipelines | Designing topologies, routing, and network security |
+
+| 🗄️ Database Architecture | 🤖 AI Integration |
+| :---: | :---: |
+| Relational modeling (ERD) and real-time PostgreSQL systems | Integrating LLMs and RAG into practical CLI/backend apps |
+
+</div>
+
+---
+
+## 📚 Tech Focus & Roadmap
+
+```text
+Information Technology
+│
+├── 📊 Data Science & AI
+│   ├── Python Data Analysis & Computer Vision
+│   └── Google Gemini API & RAG Systems
+│
+├── 🗄️ Database Systems
+│   ├── PostgreSQL (Real-time LISTEN/NOTIFY)
+│   └── Relational Modeling (Oracle Data Modeler)
+│
+├── 🌐 Network Engineering
+│   ├── Associate Network Administrator (KOMDIGI DTS)
+│   └── Network Security & Troubleshooting
+│
+└── 🚀 Development Workflow
+    ├── Git & GitHub Collaboration
+    └── CLI & Web Portfolio Deployment
+```
+
+---
+
+## 💻 Featured Projects
+
+- **[SIBIMA-AI](https://github.com/Rafli-Jayy/SIBIMA-AI)** — AI-powered tutoring management information system built with Python CLI, PostgreSQL (18 relational entities), and a role-based Google Gemini assistant with RAG.
+- **[SIRASA](https://github.com)** — Hospital outpatient queue management system featuring real-time PostgreSQL `LISTEN/NOTIFY` synchronization and offline Piper Text-to-Speech (TTS) announcements.
+- **[Personal Portfolio](https://vercel.app)** — Interactive minimalist developer portfolio built with Astro and Tailwind CSS, deployed on Vercel.
+- **Vehicle Speed Detection System** — Computer vision and data analysis pipeline designed to detect, track, and measure vehicle speeds for traffic monitoring.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://vercel.app" alt="Tegarhfz GitHub Stats" />
+  <img height="170" src="https://vercel.app" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+I'm always open to learning opportunities, exchanging ideas, and collaborating on tech projects.
+
+**Let's learn, build, and grow together!**
+
+<br/>
+
+<img src="https://komarev.com" alt="Profile Views" />
+
+</div>
