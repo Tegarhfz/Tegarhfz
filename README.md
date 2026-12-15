@@ -123,9 +123,9 @@ Information Technology
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-  <img alt="Tegarhfz GitHub Contribution Snake" src="https://githubusercontent.com">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafli-Jayy/Rafli-Jayy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafli-Jayy/Rafli-Jayy/output/github-contribution-grid-snake.svg">
+  <img alt="Jaya's GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rafli-Jayy/Rafli-Jayy/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
