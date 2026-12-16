@@ -31,7 +31,7 @@ I'm passionate about **Data Science, Network Engineering, Relational Database Mo
 - 💻 Building solutions with **Python, PostgreSQL, and Oracle SQL Data Modeler**
 - 🤖 Developing AI-integrated systems using **Google Gemini API & RAG**
 - 📊 Experienced in **Data Analysis** and computer vision pipelines
-- 🌐 Check out my interactive portfolio at **[tegarhfz.vercel.app](https://vercel.app)**
+- 🌐 Check out my interactive portfolio at **[tegarhfz.vercel.app](https://tegarhfz.vercel.app)**
 
 ---
 
